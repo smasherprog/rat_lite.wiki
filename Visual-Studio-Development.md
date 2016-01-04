@@ -1,6 +1,3 @@
-<p><b>Client.sln:</b> Builds an application you would give to a person and tell them to run so you can connect to their computer.<br/> 
-<b>Viewer.sln:</b> Builds an application that you use to see and interact with the Client application.
-</p>
 <h4>Visual Studio 2015 setup</h4>
 <h5>Dependencies:</h5>
 
@@ -29,11 +26,7 @@ The fix is to open the file c:\wxwidgets\src\tiff\libtiff\tif_config.h, goto lin
     #if (defined(_MSC_VER) && (_MSC_VER < 1900))
         #define snprintf _snprintf
     #endif
-
-
 Now, batch build and the compile will succeed.
-
-
 <b>Boost</b>
 <ul>
 <li>
@@ -44,5 +37,12 @@ For example, goto 1.60.0 folder, then download boost_1_60_0-msvc-14.0-64.exe    
 Install to c:\boost
 </li>
 </ul>
-
-
+<h3>Building</h3>
+<p>Download the latest code https://github.com/smasherprog/Remote_Access_Library/archive/master.zip and extract anywhere</p>
+<p>There are two solutions:</p>
+<ul>
+<li>
+<b>Client.sln:</b> Builds an application you would give to a person and tell them to run so you can connect to their computer.
+</li>
+<li><b>Viewer.sln:</b> Builds an application that you use to see and interact with the Client application.</li>
+</ul>
