@@ -38,7 +38,7 @@ Install to c:\boost
 </li>
 </ul>
 <h3>Building</h3>
-<p>Download the latest code https://github.com/smasherprog/Remote_Access_Library/archive/master.zip and extract anywhere</p>
+<p>Download the latest code <a href="https://github.com/smasherprog/Remote_Access_Library/archive/master.zip">master.zip</a> and extract anywhere</p>
 <p>There are two solutions:</p>
 <ul>
 <li>
