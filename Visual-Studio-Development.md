@@ -1,6 +1,3 @@
-
-<h3>Visual Studio Development</h3>
-
 <p><b>Client.sln:</b> Builds an application you would give to a person and tell them to run so you can connect to their computer.<br/> 
 <b>Viewer.sln:</b> Builds an application that you use to see and interact with the Client application.
 </p>
