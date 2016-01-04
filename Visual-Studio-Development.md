@@ -26,7 +26,7 @@ The fix is to open the file c:\wxwidgets\src\tiff\libtiff\tif_config.h, goto lin
     #if (defined(_MSC_VER) && (_MSC_VER < 1900))
         #define snprintf _snprintf
     #endif
-Now, batch build and the compile will succeed.
+<p>Now, batch build and the compile will succeed.</p>
 <b>Boost</b>
 <ul>
 <li>
