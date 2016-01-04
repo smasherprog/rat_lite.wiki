@@ -28,11 +28,12 @@ Build all of the libraries in Visual studio by going to Build -> Batch Build -> 
 <b>C1189 #error: Macro definition of snprintf conflicts with Standard Library function declaration</b><br/>
 The fix is to open the file c:\wxwidgets\src\tiff\libtiff\tif_config.h, goto line 367 and replace it with the following
 </p>
-<pre>
-#if (defined(_MSC_VER) && (_MSC_VER < 1900))
-  #define snprintf _snprintf
-#endif
-</pre>
+
+    #if (defined(_MSC_VER) && (_MSC_VER < 1900))
+        #define snprintf _snprintf
+    #endif
+
+
 Now, batch build and the compile will succeed.
 
 
