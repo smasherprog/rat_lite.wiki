@@ -43,7 +43,7 @@ Install to c:\boost
 <p>There are two solutions:</p>
 <ul>
 <li>
-<b>Client.sln:</b> Builds an application you would give to a person and tell them to run so you can connect to their computer.
+<b>Server.sln:</b> Builds an application you would give to a person and tell them to run so you can connect to their computer.
 </li>
-<li><b>Viewer.sln:</b> Builds an application that you use to see and interact with the Client application.</li>
+<li><b>Client.sln:</b> Builds an application that you use to see and interact with the Server application.</li>
 </ul>
