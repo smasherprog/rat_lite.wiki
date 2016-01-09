@@ -27,6 +27,7 @@ The fix is to open the file c:\wxwidgets\src\tiff\libtiff\tif_config.h, goto lin
         #define snprintf _snprintf
     #endif
 <p>Now, batch build and the compile will succeed.</p>
+<p>Note on wxwidget batch build for 32/64 bit: The wxwidgets build process only supports either 64 bit or 32 bit at a time. Building one, then the other will overwrite the previous files because the Paths and names are the same.</p>
 <b>Boost</b>
 <ul>
 <li>
