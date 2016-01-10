@@ -15,7 +15,7 @@ Open the latest solution file in C:\wxWidgets\build\msw\    as of 3.0.2  the sol
 <br/>
 </li>
 <li>
-Build all of the libraries in Visual studio by going to Build -> Batch Build -> Select All -> Build . . . .  This will take a while while the build performs.
+Build all of the --x86 or x64, NOT BOTH!-- libraries in Visual studio by going to Build -> Batch Build -> Select All -> Build . . . .  This will take a while while the build performs. Dont build both 32 bit and 64 bit as one will overwrite the other.
 </li>
 </ul>
 <p>If you attempt to build 3.0.2 and receive a the build error<br/>
