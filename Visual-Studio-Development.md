@@ -28,15 +28,10 @@ The fix is to open the file c:\wxwidgets\src\tiff\libtiff\tif_config.h, goto lin
     #endif
 <p>Now, batch build and the compile will succeed.</p>
 <p>Note on wxwidget batch build for 32/64 bit: The wxwidgets build process only supports either 64 bit or 32 bit at a time. Building one, then the other will overwrite the previous files because the Paths and names are the same.</p>
-<b>Boost</b>
+<b>Openssl</b>
 <ul>
-<li>
-Download the latest release from here http://sourceforge.net/projects/boost/files/boost-binaries/  Currently working with 1.60<br/>
-For example, goto 1.60.0 folder, then download boost_1_60_0-msvc-14.0-64.exe     and  boost_1_60_0-msvc-14.0-32.exe
-</li>
-<li>
-Install to c:\boost
-</li>
+<li>Download and install the pre built openssl binaries for both 32 bit and 64 bit from https://slproweb.com/products/Win32OpenSSL.html. Don't download the light version, you need the other, regular version.</li>
+<li>Install using the default installation directories, and choose to install the binaries to the /bin directory, not the system directory.</li>
 </ul>
 <h3>Building</h3>
 <p>Download the latest code <a href="https://github.com/smasherprog/Remote_Access_Library/archive/master.zip">master.zip</a> and extract anywhere</p>
