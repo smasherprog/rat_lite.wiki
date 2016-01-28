@@ -34,7 +34,7 @@ The fix is to open the file c:\wxwidgets\src\tiff\libtiff\tif_config.h, goto lin
 Download the latest release from here http://sourceforge.net/projects/boost/files/boost-binaries/ Currently working with 1.60. For example, goto 1.60.0 folder, then download boost_1_60_0-msvc-14.0-64.exe and boost_1_60_0-msvc-14.0-32.exe
 </li>
 <li>Install to c:\boost</li>
-<ul>
+</ul>
 <h4>Openssl</h4>
 <ul>
 <li>Download and install the pre built openssl binaries for both 32 bit and 64 bit from https://slproweb.com/products/Win32OpenSSL.html. Don't download the light version, you need the other, regular version.</li>
