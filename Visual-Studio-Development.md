@@ -3,14 +3,14 @@
 <h4>libjpeg-turbo</h4>
 <ul>
 <li>
-Download the latest release from here http://sourceforge.net/projects/libjpeg-turbo/files/ Currently working with 1.4.2. For example, goto 1.4.2 folder, then download and install libjpeg-turbo-1.4.2-vc64.exe and libjpeg-turbo-1.4.2-vc.exe
+Download the latest release from <a href="http://sourceforge.net/projects/libjpeg-turbo/files/">http://sourceforge.net/projects/libjpeg-turbo/files/</a> Currently working with 1.4.2. For example, goto 1.4.2 folder, then download and install libjpeg-turbo-1.4.2-vc64.exe and libjpeg-turbo-1.4.2-vc.exe
 </li>
 <li>Install using defaults, which means the install directories will be C:\libjpeg-turbo and C:\libjpeg-turbo-64</li>
 </ul>
 <h4>Boost</h4>
 <ul>
 <li>
-Download the latest release from here http://sourceforge.net/projects/boost/files/boost-binaries/ Currently working with 1.60. For example, goto 1.60.0 folder, then download boost_1_60_0-msvc-14.0-64.exe and boost_1_60_0-msvc-14.0-32.exe
+Download the latest release from <a href="http://sourceforge.net/projects/boost/files/boost-binaries/">http://sourceforge.net/projects/boost/files/boost-binaries/</a> Currently working with 1.60. For example, goto 1.60.0 folder, then download boost_1_60_0-msvc-14.0-64.exe and boost_1_60_0-msvc-14.0-32.exe
 </li>
 <li>Install to c:\boost</li>
 </ul>
