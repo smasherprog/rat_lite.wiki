@@ -1,4 +1,5 @@
 <h4>Ubuntu Setup</h4>
+<p>This is work in progress. I started a CMAKE file, but have not completed it yet. Any help here is appriciated!</p>
 <h5>Dependencies:</h5>
 <h4>libjpeg-turbo, Boost, Openssl, Fltk</h4>
 <ul>
