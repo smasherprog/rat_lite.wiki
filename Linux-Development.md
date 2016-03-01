@@ -3,6 +3,6 @@
 <h5>Dependencies:</h5>
 <h4>libjpeg-turbo, Boost, Openssl, Fltk, Clang, GTK3</h4>
 <ul>
-<li>sudo apt-get install libjpeg-turbo8-dev libboost-all-dev libssl-dev libfltk1.3-dev build-essentials clang libxext-dev libx11-dev libxfixes-dev</li>
+<li>sudo apt-get install libjpeg-turbo8-dev libboost-all-dev libssl-dev libfltk1.3-dev clang libxext-dev libx11-dev libxfixes-dev</li>
 </ul>
 
