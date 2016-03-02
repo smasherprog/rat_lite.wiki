@@ -7,13 +7,6 @@ Download the latest release from <a href="http://sourceforge.net/projects/libjpe
 </li>
 <li>Install using <b>defaults</b>, which means the install directories will be C:\libjpeg-turbo and C:\libjpeg-turbo-64</li>
 </ul>
-<h4>Boost</h4>
-<ul>
-<li>
-Download the latest release from <a href="http://sourceforge.net/projects/boost/files/boost-binaries/">http://sourceforge.net/projects/boost/files/boost-binaries/</a> Currently working with 1.60. For example, goto 1.60.0 folder, then download boost_1_60_0-msvc-14.0-64.exe and boost_1_60_0-msvc-14.0-32.exe
-</li>
-<li>Install to c:\boost</li>
-</ul>
 <h4>Openssl</h4>
 <ul>
 <li>Download and install the latest release from <a href="https://slproweb.com/products/Win32OpenSSL.html">https://slproweb.com/products/Win32OpenSSL.html</a> . Don't download the light version, you need the other, regular version.</li>
