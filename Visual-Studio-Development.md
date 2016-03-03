@@ -1,12 +1,5 @@
 <h4>Visual Studio 2015 setup</h4>
 <h5>Dependencies:</h5>
-<h4>libjpeg-turbo</h4>
-<ul>
-<li>
-Download the latest release from <a href="http://sourceforge.net/projects/libjpeg-turbo/files/">http://sourceforge.net/projects/libjpeg-turbo/files/</a> Currently working with 1.4.2. For example, goto 1.4.2 folder, then download and install libjpeg-turbo-1.4.2-vc64.exe and libjpeg-turbo-1.4.2-vc.exe
-</li>
-<li>Install using <b>defaults</b>, which means the install directories will be C:\libjpeg-turbo and C:\libjpeg-turbo-64</li>
-</ul>
 <h4>Openssl</h4>
 <ul>
 <li>Download and install the latest release from <a href="https://slproweb.com/products/Win32OpenSSL.html">https://slproweb.com/products/Win32OpenSSL.html</a> . Don't download the light version, you need the other, regular version.</li>
