@@ -1,10 +1,6 @@
 <h4>Visual Studio 2015 setup</h4>
 <h5>Dependencies:</h5>
-<h4>Openssl</h4>
-<ul>
-<li>Download and install the latest release from <a href="https://slproweb.com/products/Win32OpenSSL.html">https://slproweb.com/products/Win32OpenSSL.html</a> . Don't download the light version, you need the other, regular version.</li>
-<li>Install using the <b>defaults</b> and choose to install the binaries to the System directory, which means the install directories will be C:\OpenSSL-Win32 and C:\OpenSSL-Win64</li>
-</ul>
+<p>All dependencies are in nuget packages, which are: boost; openssl; libjpeg-turbo; and fltk.</p>
 <h3>Building</h3>
 <p>Download the latest code <a href="https://github.com/smasherprog/Remote_Access_Library/archive/master.zip">master.zip</a> and extract anywhere</p>
 <p>There are two solutions:</p>
