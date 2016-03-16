@@ -11,7 +11,7 @@
 <p>There are two solutions:</p>
 <ul>
 <li>
-<b>Server.project:</b> Builds an application you would give to a person and tell them to run so you can connect to their computer.
+<b>Server.workspace:</b> Builds an application you would give to a person and tell them to run so you can connect to their computer.
 </li>
-<li><b>Client:</b> Not yet created</li>
+<li><b>Client.workspace:</b> Not yet created</li>
 </ul>
