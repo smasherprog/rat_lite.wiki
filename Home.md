@@ -26,7 +26,7 @@ Latest c++ standards: c++ 14
 <a href="https://github.com/smasherprog/Remote_Access_Library/wiki/Visual-Studio-Development">Visual Studio</a>
 </li>
 <li>
-<a href="https://github.com/smasherprog/Remote_Access_Library/wiki/Ubuntu-Development">Ubuntu</a>
+<a href="https://github.com/smasherprog/Remote_Access_Library/wiki/Linux-Development">Linux</a>
 </li>
 </ul>
 </p>
