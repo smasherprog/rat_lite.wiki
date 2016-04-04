@@ -4,13 +4,6 @@
 <p>CrystaX</p>
 <h3>Building</h3>
 <p>Download the 10.3.1 <a href="https://www.crystax.net/en/android/ndk">CrystaX</a> and extract one Folder above the Root of the Remote Access Library.</p>
-Folder \
-       |
-       Remote_Access_Library -
-       |
-       crystax-ndk-10.3.1  -
-       |
-
 <p>There is currently one solution:</p>
 <ul>
 <li>
