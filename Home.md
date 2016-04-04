@@ -5,7 +5,7 @@
 Simple code
 </li>
 <li>
-Cross-platform
+Cross-platform:Win, Linux, (all)Web Browsers, Andriod, IOS(Probably not IOS, but maybe)
 </li>
 <li>
 Performance 
@@ -17,7 +17,7 @@ Extendable
 Security
 </li>
 <li>
-Latest c++ standards: c++ 14 
+Latest standards: c++ 14 
 </li>
 </ul>
 <h3>How to get started:</h3>
@@ -25,8 +25,9 @@ Latest c++ standards: c++ 14
 <li>
 <a href="https://github.com/smasherprog/Remote_Access_Library/wiki/Visual-Studio-Development">Visual Studio</a>
 </li>
+<li><a href="https://github.com/smasherprog/Remote_Access_Library/wiki/Android-Development">Android</a> </li>
 <li>
-<a href="https://github.com/smasherprog/Remote_Access_Library/wiki/Linux-Development">Linux</a>
+<a href="https://github.com/smasherprog/Remote_Access_Library/wiki/Ubuntu-Development">Ubuntu</a>
 </li>
 </ul>
 </p>
@@ -34,4 +35,8 @@ Latest c++ standards: c++ 14
 
 
 <h3>LICENSE:</h3>
-<p>https://tldrlegal.com/license/mit-license MIT</p>
+<p>https://tldrlegal.com/license/mit-license</p>
+<p>
+<img src="https://raw.githubusercontent.com/smasherprog/Remote_Access_Library/master/Windows_to_Linux.png" target="_blank"/>
+<img src="https://raw.githubusercontent.com/smasherprog/Remote_Access_Library/master/linux_to_windows.png" target="_blank"/>
+</p>
