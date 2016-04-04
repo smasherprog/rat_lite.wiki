@@ -1,8 +1,7 @@
 <h4>Android setup</h4>
 <p>All Android development is inside of Visual studio.</p>
 <h5>Dependencies:</h5>
-<p>CrystaX:</p>
-<p>Download the 10.3.1 <a href="https://www.crystax.net/en/android/ndk">CrystaX</a> and extract one Folder above the Root of the Remote Access Library.</p>
+<p>CrystaX:<br/>Download the 10.3.1 <a href="https://www.crystax.net/en/android/ndk">CrystaX</a> and extract one Folder above the Root of the Remote Access Library.</p>
 <p>There is currently one solution:</p>
 <ul>
 <li>
