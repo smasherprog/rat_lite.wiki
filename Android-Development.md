@@ -1,7 +1,7 @@
 <h4>Android setup</h4>
 <p>All Android development is inside of Visual studio.</p>
 <h5>Dependencies:</h5>
-<p>All dependencies are in nuget packages, which are: asio; open_ssl; libjpeg-turbo.</p>
+<p>All dependencies are in nuget packages, which are: boost; asio; open_ssl; libjpeg-turbo.</p>
 <h3>Building</h3>
 <p>Download the latest code <a href="https://github.com/smasherprog/Remote_Access_Library/archive/master.zip">master.zip</a> and extract anywhere</p>
 <p>There currently one Solution:</p>
