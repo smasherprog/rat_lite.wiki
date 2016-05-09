@@ -1,5 +1,4 @@
-<h4>Ubuntu 15.10 Setup</h4>
-<b>Linux development is going to be shifting to Visual Studio with the release of the ability to build and debug linux applications from within visual studio. <a href="https://visualstudiogallery.msdn.microsoft.com/725025cf-7067-45c2-8d01-1e0fd359ae6e">link</a></b>
+<h4>Ubuntu 15.10 and 16.04 Setup</h4>
 <h5>Dependencies:</h5>
 <h4>libjpeg-turbo, Boost, Openssl, Fltk, Clang, X11, gcc, codelite</h4>
 <ul>
