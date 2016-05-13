@@ -3,7 +3,7 @@
 <h4>libjpeg-turbo, Boost, Openssl, Fltk, Clang, X11, gcc, codelite</h4>
 <ul>
 <li>Open a terminal and type:</li>
-<li>sudo apt-get install libjpeg-turbo8-dev libboost-all-dev libssl-dev libfltk1.3-dev clang libxext-dev libx11-dev libxfixes-dev gcc lldb</li>
+<li>sudo apt-get install libjpeg-turbo8-dev libboost-all-dev libssl-dev libfltk1.3-dev clang libxext-dev libx11-dev libxfixes-dev gcc lldb libxtst-dev</li>
 <li>Follow installation instructions for codelite here: <a href="http://codelite.org/LiteEditor/Repositories">Repositories</a></li>
 </ul>
 <h3>Building</h3>
