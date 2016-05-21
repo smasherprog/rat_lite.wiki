@@ -10,7 +10,7 @@
 <p>There are two solutions:</p>
 <ul>
 <li>
-<b>Server.workspace:</b> Builds an application you would give to a person and tell them to run so you can connect to their computer.
+<b>Desktop_Server.workspace:</b> Builds an application you would give to a person and tell them to run so you can connect to their computer.
 </li>
-<li><b>Client.workspace:</b> Not yet created</li>
+<li><b>Desktop_Client.workspace:</b> Builds an application you would use to connect to the Server application.</li>
 </ul>
