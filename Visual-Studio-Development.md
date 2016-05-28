@@ -1,5 +1,6 @@
 <h4>Visual Studio 2015 setup</h4>
-<h5>Dependencies:</h5>
+<p>Latest Version of Nodejs from <a href="https://nodejs.org/en/">https://nodejs.org/en/</a></p>
+<p></p>
 <p>All dependencies are in nuget packages, which are: boost; asio; open_ssl; libjpeg-turbo; and fltk.</p>
 <h3>Building</h3>
 <p>Download the latest code <a href="https://github.com/smasherprog/Remote_Access_Library/releases">Release</a> and extract anywhere</p>
