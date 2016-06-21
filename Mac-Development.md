@@ -1,0 +1,12 @@
+<h2>IN Progress!</h2>
+<h4>CodeLite setup</h4>
+<h5>Dependencies:</h5>
+<h4>libjpeg-turbo, Boost, Openssl, Fltk, HomeBrew(Package Manager like apt-get), and CodeLite</h4>
+<ul>
+<li>Install Codelite by going here: <a href="http://downloads.codelite.org">http://downloads.codelite.org</a></li>
+<li>Install Homebrew by opening a terminal and typing:</li>
+<li>/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"</li>
+<li></li>
+<li>Install Library Dependencies by opening a terminal and type:</li>
+<li>brew install boost fltk libjpeg-turbo openssl</li>
+</ul>
