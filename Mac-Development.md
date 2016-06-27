@@ -1,6 +1,7 @@
 <h4>CodeLite setup</h4>
 <h5>Dependencies:</h5>
 <h4>libjpeg-turbo, Boost, Openssl, Fltk, HomeBrew(Package Manager like apt-get for Mac), and CodeLite</h4>
+
 <ul>
 <li>1) Install Codelite by going here: <a href="http://downloads.codelite.org">http://downloads.codelite.org</a></li>
 <li>2) Install Homebrew by opening a terminal and typing:</li>
@@ -10,4 +11,5 @@
 <li>4) Setup file and folder links by opening a terminal and type:</li>
 <li>cd /usr/local/include</li>
 <li>ln -s ../opt/openssl/include/openssl .</li>
+<li>ln -s ../opt/jpeg-turbo/include/turbojpeg.h .</li>
 </ul>
