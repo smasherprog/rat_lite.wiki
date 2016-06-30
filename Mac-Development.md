@@ -8,3 +8,6 @@
 <li>3) Install Library Dependencies by opening a terminal and type:</li>
 <li>brew install boost fltk libjpeg-turbo openssl</li>
 </ul>
+You must also goto Settings -> Build Settings -> Compilers -> -> Advanced
+and Uncheck the option: "Pass object list to the linker via file" to fix building.
+![](https://cloud.githubusercontent.com/assets/3393733/16475334/6db55476-3e32-11e6-919e-559974ef7836.PNG)
