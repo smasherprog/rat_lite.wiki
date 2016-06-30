@@ -1,5 +1,5 @@
 <h4>Windows Development</h4>
-<p>Download Visual Studio Community from <a href="https://www.visualstudio.com/post-download-vs?sku=community">https://www.visualstudio.com/post-download-vs?sku=community</a></p>
+<p>Visual Studio: <a href="https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx">https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx</a></p>
 <p>Latest Version of Nodejs from <a href="https://nodejs.org/en/">https://nodejs.org/en/</a></p>
 <p>All dependencies are in nuget packages, which are: boost; asio; open_ssl; libjpeg-turbo; and fltk.</p>
 <h3>Building</h3>
