@@ -15,4 +15,7 @@ and Uncheck the option: "Pass object list to the linker via file" to fix buildin
 ![](https://cloud.githubusercontent.com/assets/3393733/16475334/6db55476-3e32-11e6-919e-559974ef7836.PNG)
 2)<br/>
 You must turn off Smart Dashes otherwise your double dashes turn into a single dash which is NOT correct.
-![](https://cloud.githubusercontent.com/assets/3393733/16475815/74a17342-3e36-11e6-8199-58b387593043.PNG)
+![](https://cloud.githubusercontent.com/assets/3393733/16475980/b5fc8d9e-3e37-11e6-8fa3-8c3e8a904501.PNG)
+![](https://cloud.githubusercontent.com/assets/3393733/16475981/b5fcaea0-3e37-11e6-9657-22e4f89638df.PNG)
+![](https://cloud.githubusercontent.com/assets/3393733/16475979/b5fbe646-3e37-11e6-9d09-f0b9c9fca37d.PNG)
+![](https://cloud.githubusercontent.com/assets/3393733/16475982/b5fd9b94-3e37-11e6-9394-997fe9db30e2.PNG)
