@@ -1,4 +1,5 @@
-<h4>Visual Studio 2015 setup</h4>
+<h4>Windows Development</h4>
+<p>Download Visual Studio Community from <a href="https://www.visualstudio.com/post-download-vs?sku=community">https://www.visualstudio.com/post-download-vs?sku=community</a></p>
 <p>Latest Version of Nodejs from <a href="https://nodejs.org/en/">https://nodejs.org/en/</a></p>
 <p>All dependencies are in nuget packages, which are: boost; asio; open_ssl; libjpeg-turbo; and fltk.</p>
 <h3>Building</h3>
