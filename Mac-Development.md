@@ -8,8 +8,4 @@
 <li>/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"</li>
 <li>3) Install Library Dependencies by opening a terminal and type:</li>
 <li>brew install boost fltk libjpeg-turbo openssl</li>
-<li>4) Setup file and folder links by opening a terminal and type:</li>
-<li>cd /usr/local/include</li>
-<li>ln -s ../opt/openssl/include/openssl .</li>
-<li>ln -s ../opt/jpeg-turbo/include/turbojpeg.h .</li>
 </ul>
