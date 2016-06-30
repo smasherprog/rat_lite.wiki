@@ -2,19 +2,22 @@
 <p>This library is intended to be a VNC-like application, but with a few design goals:
 <ul>
 <li>
-Simple code
+Simple  (download and press build -- no complicated steps)
 </li>
 <li>
-Cross-platform:Win, Linux, (all)Web Browsers, Andriod, IOS(Probably not IOS, but maybe)
+Cross-platform:Windows desktop, windows phone, Linux, Modern Web Browsers, Andriod, Mac desktop, iphone
 </li>
 <li>
 Performance 
 </li>
 <li>
-Extendable 
+Extreme Compression (libjpeg-turbo + zstd)
 </li>
 <li>
-Security
+Encryption (openssl)
+</li>
+<li>
+Extendable 
 </li>
 <li>
 Latest standards: c++ 14 
@@ -29,9 +32,13 @@ Latest standards: c++ 14
 <li>
 <a href="https://github.com/smasherprog/Remote_Access_Library/wiki/Ubuntu-Development">Ubuntu</a>
 </li>
+<li>
+<a href="https://github.com/smasherprog/Remote_Access_Library/wiki/Mac-Development">Mac</a>
+</li>
 </ul>
 </p>
 <p>The library is not yet stable and in development . . . </p>
+
 
 
 <h3>LICENSE:</h3>
