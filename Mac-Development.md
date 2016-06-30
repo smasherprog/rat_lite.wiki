@@ -4,7 +4,7 @@
 
 <ul>
 <li>1) Install Codelite by going here: <a href="http://downloads.codelite.org">http://downloads.codelite.org</a></li>
-<li>2) Install Homebrew by opening a terminal and typing: <br/>/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"</li>
+<li>2) Install Homebrew by opening a terminal and typing: <br/>`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`</li>
 <li>3) Install Library Dependencies by opening a terminal and type:</li>
 <li>brew install boost fltk libjpeg-turbo openssl</li>
 </ul>
