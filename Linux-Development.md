@@ -1,6 +1,6 @@
 <h4>CodeLite setup</h4>
 <h5>Dependencies:</h5>
-<h4>libjpeg-turbo, Boost, Openssl, Fltk, HomeBrew(Package Manager like apt-get), and CodeLite</h4>
+<h5>libjpeg-turbo, Boost, Openssl, Fltk, HomeBrew(Package Manager like apt-get), and CodeLite</h5>
 
 <ul>
 <li>1) Install Codelite by going here: <a href="http://downloads.codelite.org">http://downloads.codelite.org</a></li>
