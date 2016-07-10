@@ -7,8 +7,7 @@
  </ul>
  <h3>Building</h3>
  <p>Download the latest code <a href="https://github.com/smasherprog/Remote_Access_Library/releases">Release</a> and extract anywhere</p>
--<p>There are two solutions:</p>
-+<p>There are two solutions to open using codelite:</p>
+<p>There are two solutions to open using codelite:</p>
  <ul>
  <li>
  <b>Linux_Desktop_Server.workspace:</b> Builds an application you would give to a person and tell them to run so you can connect to their computer.
