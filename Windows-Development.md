@@ -7,7 +7,7 @@
  <li>Install dependencies</li>
 </ul>
     
-    C:\vcpkg> vcpkg install fltk boost openssl libjeg-turbo zlib
+    C:\vcpkg> vcpkg install fltk boost openssl libjpeg-turbo zlib
 
 <ul>
 <li>Latest Visual Studio: <a href="https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx">https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx</a></li>
