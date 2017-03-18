@@ -10,8 +10,7 @@
 <h3>Building</h3>
 <p>Download the latest code <a href="https://github.com/smasherprog/Remote_Access_Library/releases">Release</a> and extract anywhere and use cmake to build</p>
 <h4>Note: make sure to pass the <a href="https://github.com/Microsoft/vcpkg/blob/master/docs/EXAMPLES.md#example-1-2-b">CMAKE_TOOLCHAIN_FILE</a> when building to ensure the dependent libraries are linked in similar to below.</h4>
-```
-PS D:\remote_access_library> mkdir build
-PS D:\remote_access_library> cd build
-PS D:\remote_access_library\build> cmake .. "-DCMAKE_TOOLCHAIN_FILE=D:\src\vcpkg\scripts\buildsystems\vcpkg.cmake"
-```
+
+    PS D:\remote_access_library> mkdir build
+    PS D:\remote_access_library> cd build
+    PS D:\remote_access_library\build> cmake .. "-DCMAKE_TOOLCHAIN_FILE=D:\src\vcpkg\scripts\buildsystems\vcpkg.cmake"
