@@ -1,4 +1,6 @@
 <h4>Windows Development</h4>
+For the full script that used to create tne Visual Studio project, check out <a href="https://github.com/smasherprog/Remote_Access_Library/blob/master/windows_build.bat">windows_build.bat</a> as this contains everything needed to get started from below.
+
  <h5>Dependencies:</h5>
  <h5>libjpeg-turbo, Boost, Openssl, Fltk, zlib</h5>
  <ul>
@@ -20,4 +22,3 @@
     C:\remote_access_library> cd build
     C:\remote_access_library\build> cmake .. "-DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake"
 
-For the full script that used to create tne Visual Studio project, check out <a href="https://github.com/smasherprog/Remote_Access_Library/blob/master/windows_build.bat">windows_build.bat</a> as this contains everything needed to get started from above.
