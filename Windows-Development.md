@@ -15,10 +15,10 @@
     
     C:\vcpkg> vcpkg install fltk boost openssl libjpeg-turbo zlib
 
-
-<h4>Note: make sure to pass the <a href="https://github.com/Microsoft/vcpkg/blob/master/docs/EXAMPLES.md#example-1-2-b">CMAKE_TOOLCHAIN_FILE</a> when building to ensure the dependent libraries are linked in similar to below.</h4>
+<p>Create a folder called build in the root of the source, then call cmake as below </p>
 
     C:\remote_access_library> mkdir build
     C:\remote_access_library> cd build
     C:\remote_access_library\build> cmake .. "-DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake"
 
+<h4>Note: make sure to pass the <a href="https://github.com/Microsoft/vcpkg/blob/master/docs/EXAMPLES.md#example-1-2-b">CMAKE_TOOLCHAIN_FILE</a> when building to ensure the dependent libraries are linked in similar to below.</h4>
