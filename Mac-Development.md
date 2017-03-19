@@ -1,8 +1,3 @@
-<h4>CodeLite setup</h4>
-<h5>Dependencies:</h5>
-<h5>libjpeg-turbo, Boost, Openssl, Fltk</h5>
-<ul>
-<li>Install Homebrew by following the instructions here: http://brew.sh/</li>
-<li>Install Library Dependencies by opening a terminal and type:</li>
-<li>brew install boost fltk libjpeg-turbo openssl</li>
-</ul>
+<h4>Mac Development</h4>
+<p>Download and install latest version of Cmake following directions <a href="http://tudat.tudelft.nl/projects/tudat/wiki/Install_on_Mac_OS_X#Install-CMake-on-Mac-OS-X">here</a>. Cmake must be added to the PATH so cmake works via the comand line.</p><p>Xcode must be updated to the latest version.</p>
+<p></p>
