@@ -6,7 +6,7 @@
  <li>Install dependencies</li>
 </ul>
     
-    C:\vcpkg> vcpkg install fltk boost openssl libjpeg-turbo zlib libuv
+    C:\vcpkg> vcpkg install fltk:x86-windows-static boostx86-windows-static opensslx86-windows-static libjpeg-turbox86-windows-static zlibx86-windows-static libuvx86-windows-static
 
 <p>Create a folder called build in the root of the source, then call cmake as below </p>
 
