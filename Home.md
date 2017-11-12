@@ -10,9 +10,9 @@
 
 ## Building - Server
 Below are examples to build. Some paths, like windows vcpkg will need to be updated to your location to the vcpkg.cmake  
-* Mac: cmake -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl . && make
-* Windows: cmake -DCMAKE_TOOLCHAIN_FILE=c:\projects\build\vcpkg\scripts\buildsystems\vcpkg.cmake .
-* Ubutnu: cmake . && make
+* Mac: `cmake -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl . && make`
+* Windows: `cmake -DCMAKE_TOOLCHAIN_FILE=c:\projects\build\vcpkg\scripts\buildsystems\vcpkg.cmake .`
+* Ubutnu: `cmake . && make`
 
 ## Building - Client
 * Navigate to src/client/  
