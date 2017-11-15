@@ -2,6 +2,7 @@
 * [Cmake](https://cmake.org/download/)(Latest!)
 * [Nodejs](https://nodejs.org/en/download/current/)(Latest!)
 * TypeScript/Electron/Angular install: `npm install -g typescript electron @angular/cli@latest`
+* MAC needs homebrew `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` 
 
 ## Required Libraries
 * Mac: brew install openssl zlib libjpeg-turbo
